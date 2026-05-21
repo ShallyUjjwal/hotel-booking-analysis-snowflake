@@ -1,0 +1,31 @@
+Hotel Analytics Dashboard
+
+1. Background
+Hotel data is raw and inconsistent
+No clear visibility into revenue and booking trends
+Management needs accurate insights for decision-making
+
+2. Objectives
+Clean and standardize booking data
+Analyze monthly revenue and bookings
+Identify top revenue-generating cities
+Analyze bookings by type and status
+Display important KPIs
+
+3. Functional Requirements
+Fix missing values, duplicates, and date issues
+Transform data into monthly aggregates
+Create dashboard visuals:
+Revenue per month
+Bookings per month
+Top cities by revenue
+Bookings by type
+Bookings by status
+Show KPIs on dashboard
+
+
+4. Deliverables
+Accurate monthly metrics
+Correct KPI calculations
+Easy-to-understand dashboard
+Clean final dataset with no quality issues
