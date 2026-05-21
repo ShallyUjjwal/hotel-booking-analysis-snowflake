@@ -1,8 +1,8 @@
 # 🏨 Hotel Booking Analytics using Snowflake SQL
 
-A complete end-to-end Hotel Booking Analytics project built using Snowflake and SQL.
+A complete end-to-end Hotel Booking Analytics project built using Snowflake, SQL, and Streamlit.
 
-This project focuses on transforming raw hotel booking data into meaningful business insights through data cleaning, aggregation, and analytical reporting using Snowflake.
+This project focuses on transforming raw hotel booking data into meaningful business insights through data cleaning, aggregation, SQL analytics, and dashboard reporting.
 
 ---
 
@@ -16,7 +16,8 @@ The project includes:
 - Data transformation
 - Aggregation tables
 - KPI generation
-- Analytical SQL queries
+- SQL analytics
+- Interactive Streamlit dashboard
 
 ---
 
@@ -26,13 +27,18 @@ The project includes:
 |---|---|
 | Snowflake | Cloud Data Warehouse |
 | SQL | Data Cleaning & Analytics |
+| Streamlit | Dashboard Application |
 
 ---
-# Dashboard
+<img width="1853" height="795" alt="image" src="https://github.com/user-attachments/assets/397631d2-ca5d-4ddc-a82c-9ca773bf98db" />
 
-<img width="1221" height="662" alt="image" src="https://github.com/user-attachments/assets/02047bef-a2cd-499e-818c-e0e6d8a661ef" />
+<img width="1847" height="797" alt="image" src="https://github.com/user-attachments/assets/9023218b-c334-4166-b56d-73785199b723" />
 
-----
+
+
+
+
+-----
 
 # 📂 Project Architecture
 
@@ -45,7 +51,6 @@ Silver Layer
       ↓
 Gold Layer
       ↓
-Analytics & Reporting
-
-
-
+SQL Analytics
+      ↓
+Streamlit Dashboard
